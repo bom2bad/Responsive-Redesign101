@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ผลการเรียน | ระบบบริการการศึกษา มหาวิทยาลัยแม่โจ้</title>
+<meta name="description" content="ตรวจสอบเกรดรายวิชา เกรดเฉลี่ยสะสม และแนวโน้มผลการเรียนรายภาค">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="index.html" class="brand">
+      <img class="brand__mark" src="images/MaejoLogo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยแม่โจ้">
+      <span class="brand__text">
+        ระบบบริการการศึกษา
+        <small>มหาวิทยาลัยแม่โจ้</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="เปิดเมนูนำทาง">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <nav class="container site-nav" id="site-nav" aria-label="เมนูหลัก">
+    <a class="site-nav__link" href="index.html">หน้าหลัก</a>
+    <a class="site-nav__link" href="courses.html">ลงทะเบียนเรียน</a>
+    <a class="site-nav__link" href="grades.html" aria-current="page">ผลการเรียน</a>
+    <a class="site-nav__link" href="index.html#notices">ประกาศ</a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <section class="hero" aria-labelledby="page-heading" style="padding-block:2rem 2.5rem;">
+    <div class="container">
+      <p class="eyebrow">ปีการศึกษา 2568 · ภาคการศึกษาที่ 2</p>
+      <h1 id="page-heading" style="color:#fff;font-size:1.5rem;">ผลการเรียน</h1>
+      <p style="color:rgba(255,255,255,.78);max-width:60ch;">สรุปเกรดเฉลี่ย หน่วยกิตสะสม และผลการเรียนรายวิชาของภาคการศึกษาที่ผ่านมา สามารถขอใบแสดงผลการเรียนฉบับทางการได้ที่สำนักทะเบียน</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="summary-heading">
+    <div class="container">
+      <h2 id="summary-heading" class="section__head" style="margin-bottom:1rem;">สรุปผลการเรียน</h2>
+
+      <dl class="stat-grid">
+        <div class="stat-card">
+          <dt>เกรดเฉลี่ยสะสม (GPAX)</dt>
+          <dd>3.42</dd>
+        </div>
+        <div class="stat-card">
+          <dt>เกรดเฉลี่ยภาคนี้ (GPA)</dt>
+          <dd>3.55</dd>
+        </div>
+        <div class="stat-card">
+          <dt>หน่วยกิตสะสม</dt>
+          <dd>96 <small>/ 132</small></dd>
+        </div>
+        <div class="stat-card">
+          <dt>ลำดับชั้นปี</dt>
+          <dd>ปี 3</dd>
+        </div>
+      </dl>
+
+      <div class="layout">
+        <div class="layout__main">
+          <div class="panel">
+            <h2>รายวิชาภาคการศึกษาที่ 2 / 2568</h2>
+            <table class="grade-table">
+              <caption class="sr-only" style="position:absolute;left:-9999px;">ตารางแสดงรหัสวิชา ชื่อวิชา หน่วยกิต และเกรดที่ได้รับ</caption>
+              <thead>
+                <tr>
+                  <th scope="col">รายวิชา</th>
+                  <th scope="col">หน่วยกิต</th>
+                  <th scope="col">เกรด</th>
+                  <th scope="col">สถานะ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="col-course" data-label="รายวิชา"><strong>CPE305 โครงสร้างข้อมูลและอัลกอริทึม</strong><span>หมวดวิชาเฉพาะ</span></td>
+                  <td data-label="หน่วยกิต">3</td>
+                  <td data-label="เกรด">A</td>
+                  <td data-label="สถานะ"><span class="badge badge--success">ผ่าน</span></td>
+                </tr>
+                <tr>
+                  <td class="col-course" data-label="รายวิชา"><strong>MTH214 แคลคูลัสสำหรับวิศวกร 2</strong><span>หมวดวิชาเฉพาะ</span></td>
+                  <td data-label="หน่วยกิต">3</td>
+                  <td data-label="เกรด">B+</td>
+                  <td data-label="สถานะ"><span class="badge badge--success">ผ่าน</span></td>
+                </tr>
+                <tr>
+                  <td class="col-course" data-label="รายวิชา"><strong>ENG201 ภาษาอังกฤษเพื่อการสื่อสาร</strong><span>หมวดวิชาศึกษาทั่วไป</span></td>
+                  <td data-label="หน่วยกิต">3</td>
+                  <td data-label="เกรด">B</td>
+                  <td data-label="สถานะ"><span class="badge badge--success">ผ่าน</span></td>
+                </tr>
+                <tr>
+                  <td class="col-course" data-label="รายวิชา"><strong>GEN101 ทักษะชีวิตและการรู้เท่าทันดิจิทัล</strong><span>หมวดวิชาศึกษาทั่วไป</span></td>
+                  <td data-label="หน่วยกิต">2</td>
+                  <td data-label="เกรด">A</td>
+                  <td data-label="สถานะ"><span class="badge badge--success">ผ่าน</span></td>
+                </tr>
+                <tr>
+                  <td class="col-course" data-label="รายวิชา"><strong>PHY211 ฟิสิกส์สำหรับวิศวกร</strong><span>หมวดวิชาเฉพาะ</span></td>
+                  <td data-label="หน่วยกิต">3</td>
+                  <td data-label="เกรด">I</td>
+                  <td data-label="สถานะ"><span class="badge badge--warn">รอผลสมบูรณ์</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="layout__aside" aria-labelledby="trend-heading">
+          <div class="panel">
+            <h2 id="trend-heading">แนวโน้มเกรดเฉลี่ยรายภาค</h2>
+            <ul class="trend-bars">
+              <li><span class="bar" style="height:62%;"></span><span class="bar-label">1/67</span></li>
+              <li><span class="bar" style="height:70%;"></span><span class="bar-label">2/67</span></li>
+              <li><span class="bar" style="height:66%;"></span><span class="bar-label">1/68</span></li>
+              <li><span class="bar" style="height:78%;"></span><span class="bar-label">2/68</span></li>
+            </ul>
+            <p style="font-size:.8rem;color:var(--color-slate);margin:.8rem 0 0;">แถบแสดงสัดส่วนเกรดเฉลี่ยเทียบกับ 4.00 ในแต่ละภาคการศึกษา</p>
+          </div>
+
+          <div class="panel">
+            <h2>ขอเอกสารผลการเรียน</h2>
+            <p style="font-size:.88rem;color:var(--color-slate);">ยื่นคำร้องขอใบแสดงผลการเรียน (Transcript) ฉบับทางการผ่านระบบออนไลน์ ใช้เวลาดำเนินการ 3–5 วันทำการ</p>
+            <button type="button" class="btn btn--outline btn--block">ยื่นคำร้องขอ Transcript</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <h3>ระบบบริการการศึกษา</h3>
+      <p style="font-size:.85rem;max-width:32ch;">เว็บไซต์ตัวอย่างสำหรับงานฝึกออกแบบและพัฒนาเว็บไซต์ ข้อมูลทั้งหมดเป็นข้อมูลสมมติ</p>
+    </div>
+    <nav aria-label="ลิงก์ในส่วนท้าย">
+      <h3>เมนู</h3>
+      <ul class="site-footer__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="courses.html">ลงทะเบียนเรียน</a></li>
+        <li><a href="grades.html">ผลการเรียน</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>ติดต่อสำนักทะเบียน</h3>
+      <ul class="site-footer__links">
+        <li>อีเมล: registrar@reg.mju.ac.th (ตัวอย่าง)</li>
+        <li>โทร: 0-0000-0000</li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom">© 2569 มหาวิทยาลัยแม่โจ้ — เว็บไซต์นี้จัดทำขึ้นเพื่อการศึกษาเท่านั้น</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

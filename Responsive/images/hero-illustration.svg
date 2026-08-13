@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="ภาพประกอบระบบบริการการศึกษา">
+  <rect x="0" y="0" width="400" height="240" fill="none"/>
+  <g opacity="0.9">
+    <rect x="40" y="140" width="320" height="14" rx="7" fill="#c9a227"/>
+    <rect x="70" y="60" width="90" height="80" rx="8" fill="#2a3c63"/>
+    <rect x="170" y="30" width="90" height="110" rx="8" fill="#c9a227"/>
+    <rect x="270" y="80" width="90" height="60" rx="8" fill="#2a3c63"/>
+    <circle cx="115" cy="100" r="14" fill="#f7f5f0"/>
+    <circle cx="215" cy="70" r="14" fill="#1b2a4a"/>
+    <circle cx="315" cy="110" r="14" fill="#f7f5f0"/>
+  </g>
+</svg>

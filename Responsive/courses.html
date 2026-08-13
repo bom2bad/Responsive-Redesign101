@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ลงทะเบียนเรียน | ระบบบริการการศึกษา มหาวิทยาลัยแม่โจ้</title>
+<meta name="description" content="ค้นหาและลงทะเบียนรายวิชาสำหรับภาคการศึกษาปัจจุบัน">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a href="#main-content" class="skip-link">ข้ามไปยังเนื้อหาหลัก</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a href="index.html" class="brand">
+      <img class="brand__mark" src="images/MaejoLogo.png" alt="ตราสัญลักษณ์มหาวิทยาลัยแม่โจ้">
+      <span class="brand__text">
+        ระบบบริการการศึกษา
+        <small>มหาวิทยาลัยแม่โจ้</small>
+      </span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="เปิดเมนูนำทาง">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <nav class="container site-nav" id="site-nav" aria-label="เมนูหลัก">
+    <a class="site-nav__link" href="index.html">หน้าหลัก</a>
+    <a class="site-nav__link" href="courses.html" aria-current="page">ลงทะเบียนเรียน</a>
+    <a class="site-nav__link" href="grades.html">ผลการเรียน</a>
+    <a class="site-nav__link" href="index.html#notices">ประกาศ</a>
+  </nav>
+</header>
+
+<main id="main-content">
+  <section class="hero" aria-labelledby="page-heading" style="padding-block:2rem 2.5rem;">
+    <div class="container">
+      <p class="eyebrow">ภาคการศึกษาที่ 1 / 2569 · เพิ่ม–ถอนได้ถึง 25 ส.ค. 2569</p>
+      <h1 id="page-heading" style="color:#fff;font-size:1.5rem;">ลงทะเบียนเรียน</h1>
+      <p style="color:rgba(255,255,255,.78);max-width:60ch;">ค้นหารายวิชาที่เปิดสอน เลือกกลุ่มเรียนที่ตารางเวลาไม่ชนกัน แล้วตรวจสอบหน่วยกิตรวมก่อนกดยืนยันการลงทะเบียน</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="course-heading">
+    <div class="container layout">
+
+      <div class="layout__main">
+        <h2 id="course-heading" class="section__head" style="margin-bottom:1rem;">ค้นหารายวิชา</h2>
+
+        <form class="filter-bar" aria-label="ตัวกรองรายวิชา">
+          <div class="filter-bar__row">
+            <div class="field">
+              <label for="q">ค้นหาด้วยรหัสวิชาหรือชื่อวิชา</label>
+              <input type="search" id="q" name="q" placeholder="เช่น ENG201 หรือ ภาษาอังกฤษ">
+            </div>
+            <div class="field">
+              <label for="dept">คณะ/สาขา</label>
+              <select id="dept" name="dept">
+                <option>ทุกคณะ</option>
+                <option>วิศวกรรมศาสตร์</option>
+                <option>วิทยาศาสตร์</option>
+                <option>ศิลปศาสตร์</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="day">วันเรียน</label>
+              <select id="day" name="day">
+                <option>ทุกวัน</option>
+                <option>จันทร์</option>
+                <option>อังคาร</option>
+                <option>พุธ</option>
+                <option>พฤหัสบดี</option>
+                <option>ศุกร์</option>
+              </select>
+            </div>
+            <div class="field field--action">
+              <label for="search-btn" style="visibility:hidden;">ค้นหา</label>
+              <button id="search-btn" type="submit" class="btn btn--outline">ค้นหารายวิชา</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="course-grid">
+
+          <article class="course-card">
+            <div class="course-card__head">
+              <div>
+                <p class="course-card__code">ENG201 · หมู่ 1</p>
+                <h3 class="course-card__title">ภาษาอังกฤษเพื่อการสื่อสาร</h3>
+              </div>
+              <span class="badge badge--success">ที่นั่งว่าง 12</span>
+            </div>
+            <ul class="course-card__meta">
+              <li>🗓️ จันทร์ 09:00–12:00</li>
+              <li>📍 อาคาร 2 ห้อง 204</li>
+              <li>👤 อ.สุนีย์ พงษ์ดี</li>
+            </ul>
+            <div class="course-card__foot">
+              <span class="course-card__credit">3 หน่วยกิต</span>
+              <button type="button" class="btn btn--primary btn--sm">เพิ่มรายวิชา</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__head">
+              <div>
+                <p class="course-card__code">CPE305 · หมู่ 2</p>
+                <h3 class="course-card__title">โครงสร้างข้อมูลและอัลกอริทึม</h3>
+              </div>
+              <span class="badge badge--warn">ที่นั่งว่าง 3</span>
+            </div>
+            <ul class="course-card__meta">
+              <li>🗓️ อังคาร–พฤหัสบดี 13:00–14:30</li>
+              <li>📍 อาคารวิศวกรรม ห้อง 501</li>
+              <li>👤 ผศ.ดร.กิตติ วงศ์ไทย</li>
+            </ul>
+            <div class="course-card__foot">
+              <span class="course-card__credit">3 หน่วยกิต</span>
+              <button type="button" class="btn btn--primary btn--sm">เพิ่มรายวิชา</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__head">
+              <div>
+                <p class="course-card__code">MTH214 · หมู่ 1</p>
+                <h3 class="course-card__title">แคลคูลัสสำหรับวิศวกร 2</h3>
+              </div>
+              <span class="badge badge--success">ที่นั่งว่าง 20</span>
+            </div>
+            <ul class="course-card__meta">
+              <li>🗓️ พุธ 08:00–11:00</li>
+              <li>📍 อาคาร 1 ห้อง 108</li>
+              <li>👤 อ.ดร.มานพ ศรีสุข</li>
+            </ul>
+            <div class="course-card__foot">
+              <span class="course-card__credit">3 หน่วยกิต</span>
+              <button type="button" class="btn btn--primary btn--sm">เพิ่มรายวิชา</button>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__head">
+              <div>
+                <p class="course-card__code">GEN101 · หมู่ 3</p>
+                <h3 class="course-card__title">ทักษะชีวิตและการรู้เท่าทันดิจิทัล</h3>
+              </div>
+              <span class="badge badge--info">รออนุมัติ</span>
+            </div>
+            <ul class="course-card__meta">
+              <li>🗓️ ศุกร์ 13:00–16:00</li>
+              <li>📍 อาคาร 3 ห้อง 302</li>
+              <li>👤 อ.พิมพ์ใจ รุ่งเรือง</li>
+            </ul>
+            <div class="course-card__foot">
+              <span class="course-card__credit">2 หน่วยกิต</span>
+              <button type="button" class="btn btn--outline btn--sm">รอที่นั่งว่าง</button>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="panel" style="margin-top:1.5rem;">
+          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;">
+            <h3 style="margin:0;">ผลการค้นหารายวิชา (มุมมองตาราง)</h3>
+            <span class="badge badge--info">แสดง 4 รายการ จาก 50 รายการต่อหน้า</span>
+          </div>
+
+          <div class="table-scroll">
+            <table class="search-table">
+              <thead>
+                <tr>
+                  <th scope="col">รหัสวิชา</th>
+                  <th scope="col">ชื่อวิชา</th>
+                  <th scope="col">หน่วยกิต</th>
+                  <th scope="col">วัน/เวลา</th>
+                  <th scope="col">กลุ่ม</th>
+                  <th scope="col">เรียน</th>
+                  <th scope="col">สอบ</th>
+                  <th scope="col">เหลือ</th>
+                  <th scope="col">สถานะ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-label="รหัสวิชา">ENG201</td>
+                  <td class="col-course" data-label="ชื่อวิชา">ภาษาอังกฤษเพื่อการสื่อสาร</td>
+                  <td data-label="หน่วยกิต">3 (3-0-6)</td>
+                  <td data-label="วัน/เวลา">จ. 09:00–12:00</td>
+                  <td data-label="กลุ่ม">1</td>
+                  <td data-label="เรียน">50</td>
+                  <td data-label="สอบ">50</td>
+                  <td data-label="เหลือ">12</td>
+                  <td data-label="สถานะ"><span class="status-code status-code--a" title="ลงทะเบียนได้ตามปกติ">A</span></td>
+                </tr>
+                <tr>
+                  <td data-label="รหัสวิชา">CPE305</td>
+                  <td class="col-course" data-label="ชื่อวิชา">โครงสร้างข้อมูลและอัลกอริทึม</td>
+                  <td data-label="หน่วยกิต">3 (2-3-5)</td>
+                  <td data-label="วัน/เวลา">อ.,พฤ. 13:00–14:30</td>
+                  <td data-label="กลุ่ม">2</td>
+                  <td data-label="เรียน">40</td>
+                  <td data-label="สอบ">40</td>
+                  <td data-label="เหลือ">3</td>
+                  <td data-label="สถานะ"><span class="status-code status-code--w" title="ที่นั่งใกล้เต็ม">A</span></td>
+                </tr>
+                <tr>
+                  <td data-label="รหัสวิชา">MTH214</td>
+                  <td class="col-course" data-label="ชื่อวิชา">แคลคูลัสสำหรับวิศวกร 2</td>
+                  <td data-label="หน่วยกิต">3 (3-0-6)</td>
+                  <td data-label="วัน/เวลา">พ. 08:00–11:00</td>
+                  <td data-label="กลุ่ม">1</td>
+                  <td data-label="เรียน">60</td>
+                  <td data-label="สอบ">60</td>
+                  <td data-label="เหลือ">20</td>
+                  <td data-label="สถานะ"><span class="status-code status-code--a" title="ลงทะเบียนได้ตามปกติ">A</span></td>
+                </tr>
+                <tr>
+                  <td data-label="รหัสวิชา">GEN101</td>
+                  <td class="col-course" data-label="ชื่อวิชา">ทักษะชีวิตและการรู้เท่าทันดิจิทัล</td>
+                  <td data-label="หน่วยกิต">2 (2-0-4)</td>
+                  <td data-label="วัน/เวลา">ศ. 13:00–16:00</td>
+                  <td data-label="กลุ่ม">3</td>
+                  <td data-label="เรียน">35</td>
+                  <td data-label="สอบ">35</td>
+                  <td data-label="เหลือ">0</td>
+                  <td data-label="สถานะ"><span class="status-code status-code--c" title="ปิดรับ/รออนุมัติ">D</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <ul class="legend-list" style="margin-top:1rem;">
+            <li><b>A</b> = ลงทะเบียนได้ตามปกติผ่านหน้าเว็บ</li>
+            <li><b>D</b> = ต้องยื่นคำร้องขออนุมัติจากอาจารย์ผู้สอนหรืออาจารย์ที่ปรึกษาก่อน</li>
+            <li><b>W</b> = ที่นั่งเต็ม ระบบจะเพิ่มชื่อในบัญชีรอ (Waitlist) ให้อัตโนมัติ</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="layout__aside" aria-labelledby="cart-heading">
+        <div class="panel cart-summary">
+          <h2 id="cart-heading">รายวิชาที่เลือก</h2>
+          <ul class="cart-list">
+            <li class="cart-item">
+              <span><span class="cart-item__name">ภาษาอังกฤษเพื่อการสื่อสาร</span><span class="cart-item__code">ENG201 · หมู่ 1</span></span>
+              <span>3 นก.</span>
+            </li>
+            <li class="cart-item">
+              <span><span class="cart-item__name">โครงสร้างข้อมูลและอัลกอริทึม</span><span class="cart-item__code">CPE305 · หมู่ 2</span></span>
+              <span>3 นก.</span>
+            </li>
+            <li class="cart-item">
+              <span><span class="cart-item__name">แคลคูลัสสำหรับวิศวกร 2</span><span class="cart-item__code">MTH214 · หมู่ 1</span></span>
+              <span>3 นก.</span>
+            </li>
+          </ul>
+          <div class="cart-total">
+            <span>หน่วยกิตรวม</span>
+            <strong>9 หน่วยกิต</strong>
+          </div>
+          <button type="button" class="btn btn--primary btn--block">ยืนยันการลงทะเบียน</button>
+          <p style="font-size:.78rem;color:var(--color-slate);margin-top:.8rem;margin-bottom:0;">ระบบจะตรวจสอบตารางเรียนที่ทับซ้อนกันโดยอัตโนมัติก่อนยืนยัน</p>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div>
+      <h3>ระบบบริการการศึกษา</h3>
+      <p style="font-size:.85rem;max-width:32ch;">เว็บไซต์ตัวอย่างสำหรับงานฝึกออกแบบและพัฒนาเว็บไซต์ ข้อมูลทั้งหมดเป็นข้อมูลสมมติ</p>
+    </div>
+    <nav aria-label="ลิงก์ในส่วนท้าย">
+      <h3>เมนู</h3>
+      <ul class="site-footer__links">
+        <li><a href="index.html">หน้าหลัก</a></li>
+        <li><a href="courses.html">ลงทะเบียนเรียน</a></li>
+        <li><a href="grades.html">ผลการเรียน</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h3>ติดต่อสำนักทะเบียน</h3>
+      <ul class="site-footer__links">
+        <li>อีเมล: registrar@reg.mju.ac.th (ตัวอย่าง)</li>
+        <li>โทร: 0-0000-0000</li>
+      </ul>
+    </div>
+  </div>
+  <div class="site-footer__bottom">© 2569 มหาวิทยาลัยแม่โจ้ — เว็บไซต์นี้จัดทำขึ้นเพื่อการศึกษาเท่านั้น</div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
